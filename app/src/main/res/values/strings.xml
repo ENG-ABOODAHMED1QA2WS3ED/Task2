@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LearnApp</string>
+    <string name="welcome_title">Educational App</string>
+    <string name="android_intro_title">What is Android?</string>
+    <string name="android_intro_text">Android is a mobile operating system...</string>
+    <string name="learn_more_btn">Learn More</string>
+    <string name="settings_title">Settings</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="font_size">Font Size</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="save_btn">Save Changes</string>
+</resources>
